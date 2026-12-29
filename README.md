@@ -1,130 +1,47 @@
-# Flaviar Clone — White-Label Alcohol & Beverage E-Commerce Platform by Miracuves
+# Flaviar Clone by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxdemo.mimeld.com)
-[![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/flaviar-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/flaviar-clone/#features)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/flaviar-clone/#features)
+Launch a spirits and wine ordering platform with our white-label Flaviar clone: curated storefronts, offer shelves, order status and admin.
 
-**MXDemo** is a production-ready, white-label Flaviar clone: a complete alcohol & beverage e-commerce platform with age verification and admin console — delivered with **100% source code ownership** in **6 working days**.
+**[See the live demo](https://miracuves.com/flaviar-clone/#demo)** · **[Solution page](https://miracuves.com/flaviar-clone/)** · **[Talk to us](https://miracuves.com/contact/)**
 
-> 🍷 **See it running before you talk to anyone.** Live buyer app, store dashboard, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/flaviar-clone#demo). No sales call required.
+## Main features
 
----
+- Curated Home Shelves
+- Browse, Search & Retailer Tabs
+- Specialist Retailer Pages
+- Bottle Pages, Stars & Reviews
+- Favorites, Reorder & Restock Requests
+- Basket, Checkout & Order Rules
+- Wallet, Card or Cash
+- Tracking Screen & Handover Code
+- Couriers & Dispatch
+- Retailer Onboarding, App & Till
+- Promotions, Loyalty & Referrals
+- Catalog Admin, Reports & Accounts
 
-## 🚀 Live Demos
+## Price
 
-| Environment | URL | What you can test |
-|---|---|---|
-| 📱 Buyer App | [mas.mimeld.com](https://mas.mimeld.com) | Browse, age-verify, order, track delivery |
-| 🌐 Web Store | [mxdemo.mimeld.com](https://mxdemo.mimeld.com) | Full wine/spirits e-commerce in browser |
-| 🍾 Store Dashboard | [Solution page → Demo](https://miracuves.com/flaviar-clone#demo) | Inventory, orders, compliance, analytics |
-| 🛠️ Admin Console | [Solution page → Demo](https://miracuves.com/flaviar-clone#demo) | Stores, regions, age checks, analytics |
+**$2,499**, one-time, in USD.
 
-Demo credentials for all environments: **[miracuves.com/flaviar-clone → Demo section](https://miracuves.com/flaviar-clone/#demo)**
+Prices checked 29 December 2026. The [solution page](https://miracuves.com/flaviar-clone/#pricing) always shows the current price.
 
----
+## What is included
 
-## ✨ What Makes This Flaviar Clone Different
+- Full source code, handed over to you
+- Your name, logo and colors
+- Delivery in 6 working days for the ready-made build; custom work is scoped separately
+- 60 days of guidance, 6 months of priority bug fixes and 12 months of Android and iOS compliance updates
 
-Most alcohol-delivery scripts stop at "catalog + checkout." This platform ships with the features that actually run an alcohol-e-commerce *business*:
+The full list is in [what's included](https://miracuves.com/flaviar-clone/#included), and common questions are answered in the [FAQ](https://miracuves.com/flaviar-clone/#faq).
 
-- **Age Verification Built-In** — ID + selfie + age gate at checkout + delivery — required to sell alcohol online legally
-- **Sommelier-Grade Catalog** — varietal, region, vintage, pairing, ratings — same depth Vivino and Drizly built for wine/spirits
-- **Same-Day Delivery with ID Check** — courier scans ID at door — what enables alcohol delivery in 30+ markets
-- **Subscription Cases** — monthly curated wine/spirits cases — what drives Drizly, Flaviar, and Winc's LTV
-- **Regional Compliance Rules** — state-by-state rules for hours, IDs, deliveries — same logic every alcohol e-commerce needs
+## About this repository
 
-## 📦 Core Features
+This is a product overview. The source code is delivered to clients on purchase and is not published here.
 
-**Buyer:** age verification · browse catalog · wine/spirits education · taste profile · cart with delivery window · live tracking · reviews
+## About Miracuves
 
-**Store / Vendor:** inventory · orders · age-checked delivery · compliance reports · payouts · analytics
-
-**Admin:** regional rules · age verification · store approvals · commission engine · analytics
-
-## 🏗️ Architecture
-
-```mermaid
-flowchart LR
-    A[Buyer App<br/>Flutter]
-    B[Web Store<br/>Responsive]
-    W[Store Dashboard]
-    AD[Admin Console]
-    A --> G[REST API<br/>Node.js]
-    B --> G
-    W --> G
-    AD --> G
-    G --> DB[(PostgreSQL)]
-    G --> ES[Elasticsearch<br/>Catalog]
-    ES --> A
-    ES --> B
-    G --> AGE[Age<br/>Verification]
-```
-
-**Stack:** Flutter mobile apps · Node.js backend · Elasticsearch for catalog · PostgreSQL · Stripe · ID-verification provider · Stripe, regional gateways, ID-verification add-on
-
-## 📋 What’s Included
-
-- ✅ Full source code — backend, web, mobile apps, panels (no encryption, no license locks)
-- ✅ Deployment to your servers & app store submission assistance
-- ✅ Your branding — white-label rename, logo, colors, domain
-- ✅ 60 days post-launch support + 12 months of free updates
-- ✅ Documentation & handover
-
-**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/flaviar-clone/#features) — no "contact us for quote" games.
-
-## 🆚 Why Not Build From Scratch?
-
-Custom alcohol-delivery platforms run $80k–$300k and 5–10 months. A proven white-label base gets you to market in 6 working days for a fraction of that, with your budget preserved for compliance and courier ID checks.
-
-## 📚 Resources
-
-- 📖 [Flaviar Clone — Full Solution Page](https://miracuves.com/flaviar-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does an Alcohol E-Commerce App Cost in 2026?](https://miracuves.com/flaviar-clone#features) pricing breakdown & what's included
-- 📝 [Best Flaviar Clone Script in 2026](https://miracuves.com/flaviar-clone#features) features, pricing & launch guide
-- 🧠 [Regional Alcohol Delivery Compliance](https://miracuves.com/flaviar-clone#features) state-by-state rule map
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/flaviar-clone#faq) every claim we make, verified
-- 💻 [Flaviar Clone — Technical Stack](https://miracuves.com/flaviar-clone#techstack) languages, databases, infra, payments, hosting
-- 🔄 [Flaviar Clone — How It Works / User Flow](https://miracuves.com/flaviar-clone#flow) step-by-step product walkthrough
-
-## 🏢 About Miracuves
-
-[Miracuves Solutions](https://miracuves.com) builds white-label clone apps and custom software from Mumbai, India — 90+ ready-made solutions, live demos for every product, transparent pricing, and delivery in 6 working days. Operating since 2010.
-
-**Talk to us:** [WhatsApp](https://wa.me/919830009649) · [Schedule a consultation](https://miracuves.com/schedule-consultation/) · [miracuves.com](https://miracuves.com)
+[Miracuves](https://miracuves.com/) is a software company in Mumbai, India, building ready-made and custom software since 2010. Every figure we publish is explained in our [facts ledger](https://miracuves.com/facts/), and client work is in the [portfolio](https://miracuves.com/portfolio/).
 
 ---
 
-### ⚠️ Note on This Repository
-
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/flaviar-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
-
-*Keywords: flaviar clone, flaviar clone script, alcohol delivery, wine app, spirits e-commerce, white label Drizly, ID verification, Flutter, Node.js*
-
----
-
-<!--
-══════════════════════════════════════════════════
-TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
-══════════════════════════════════════════════════
-{APP_NAME}        Flaviar Clone
-{MX_NAME}         MXDemo
-{CATEGORY}        Alcohol & Beverage E-Commerce Platform
-{DEMO_WEB}        mxdemo.mimeld.com
-{PRICE}           $2,899
-{SLUG}            flaviar-clone
-{SOLUTION_URL}    https://miracuves.com/flaviar-clone/
-{VERTICAL}        alcohol
-
-See /tmp/verticals/alcohol.txt for the vertical config used to generate this README.
-══════════════════════════════════════════════════
--->
-
----
-
-## 🏛️ Sovereign Architecture & Institutional Engineering Reference
-
-For technical teams evaluating enterprise-scale deployments, custom white-label licensing, or sovereign source code ownership:
-
-- **100% Full Source Code Ownership:** Production-grade native mobile (iOS/Android) and distributed web microservices deployed to your own private AWS/GCP cloud.
-- **Zero Marketplace Take-Rates:** Retain 100% of platform gross merchandise volume (GMV) and transaction revenue with sovereign billing infrastructure.
+Third-party names and trademarks belong to their owners. Miracuves is not affiliated with, endorsed by or sponsored by them.
